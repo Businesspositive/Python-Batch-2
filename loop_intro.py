@@ -23,6 +23,7 @@ cnt = 0
 
 def bark():
     pass
+
 ct = 0
 for i in range(1,13):
     if i%2 == 0:
